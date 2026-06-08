@@ -1,0 +1,16 @@
+{
+  "model_name": "lead_time_forecaster",
+  "version": "1.0.0",
+  "trained_at": "2026-06-08T21:48:27.297361+00:00",
+  "metrics": {
+    "training_rows": 2000,
+    "p50_mae": 2.4184364979125164,
+    "p90_coverage": 0.899,
+    "vendor_count": 25
+  },
+  "feature_schema": [
+    "vendor_id_encoded",
+    "order_qty",
+    "historical_avg_lead_time_vendor"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "model_name": "demand_forecaster",
+  "version": "1.0.0",
+  "trained_at": "2026-06-08T21:48:27.292589+00:00",
+  "metrics": {
+    "best_model": "gradient_boosting",
+    "evaluations": [
+      {
+        "model_name": "seasonal_decomposition",
+        "mae": 52.36300657392538,
+        "mape": 100.08543498428793,
+        "rmse": 62.58491622800325,
+        "bias": -52.28583345191058
+      },
+      {
+        "model_name": "gradient_boosting",
+        "mae": 12.570291872207669,
+        "mape": 55.7607949587231,
+        "rmse": 18.164462166540808,
+        "bias": -0.021624207701900065
+      },
+      {
+        "model_name": "elastic_net",
+        "mae": 14.924545049396235,
+        "mape": 71.12823205042108,
+        "rmse": 20.21374550336691,
+        "bias": -0.06308939207165999
+      }
+    ],
+    "training_rows": 14574,
+    "test_rows": 3644
+  },
+  "feature_schema": [
+    "rolling_avg_7d",
+    "rolling_avg_30d",
+    "rolling_avg_90d",
+    "stockout_flag_prior_period"
+  ]
+}
